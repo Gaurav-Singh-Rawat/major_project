@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Unused / auto-downloaded base weights
+old_best.pt
+yolo26n.pt
+yolov8n.pt
+yolov8n-pose.pt
+
+# Ignore training artifacts in runs/, keeping only best.pt
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/runs/
+runs/detect/runs/*
+!runs/detect/runs/detect/
+runs/detect/runs/detect/*
+!runs/detect/runs/detect/train_fresh/
+runs/detect/runs/detect/train_fresh/*
+!runs/detect/runs/detect/train_fresh/weights/
+runs/detect/runs/detect/train_fresh/weights/*
+!runs/detect/runs/detect/train_fresh/weights/best.pt
+
+# Video clips and outputs
+*.mp4
+*.avi
+*.mov
